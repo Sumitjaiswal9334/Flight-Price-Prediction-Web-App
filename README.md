@@ -57,8 +57,6 @@ Flight-Price-Prediction-Web-App/
 ├── app.py                   # Flask Application
 ├── flight_price.ipynb       # Model Training Notebook
 ├── flight_rf.pkl            # Trained Random Forest Model
-├── Data_Train.xlsx          # Training Dataset
-├── Test_set.xlsx            # Testing Dataset
 ├── Procfile                 # Deployment File
 ├── requirements.txt         # Dependencies
 ├── README.md
