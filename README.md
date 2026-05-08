@@ -199,6 +199,13 @@ Your Flight price is Rs. XXXXX
 based on user inputs.
 
 ---
+## 📸 Project Preview
+
+<p align="center">
+  <img src="static/homepage.png" alt="Project Screenshot" width="800"/>
+</p>
+
+---
 
 # 📌 Future Improvements
 
